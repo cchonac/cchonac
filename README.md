@@ -19,10 +19,10 @@
 ## 📄 Publications
 
 - *A Bayesian Optimization Framework for Hazardous Edge Case Discovery in World Model-Based Autonomous Driving Environments*<br>
-  Seung A Lee, **Yoon Hyuck Cho**, Min Jun Kim, Su Yeon Kim, Hyun Jun Yook, Min Seon Kang, and Youn Kyu Lee. ICOIN 2027 (accepted)
+  Seung A Lee, **Yoon Hyuck Cho**, Min Jun Kim, Su Yeon Kim, Hyun Jun Yook, Min Seon Kang, and Youn Kyu Lee. ICOIN 2027
 - *[AdverPaint: Inpainting-Based Adversarial Attack on Face Recognition Systems](https://doi.org/10.1109/ACCESS.2026.3743602)*<br>
   Soo-Hyun Lee, Hyun Jun Yook, Ga San Jhun, **Yoon Hyuck Cho**, Min Kyu Choi, and Youn Kyu Lee. IEEE Access, vol. 14, pp. 160085-160102, 2026
-- *Multilingual Vulnerability Analysis of Vision-Language Models against Typography-Based Jailbreak Attacks*<br>
+- *[Multilingual Vulnerability Analysis of Vision-Language Models against Typography-Based Jailbreak Attacks](https://d2j16w31g89z0j.cloudfront.net/site/jcci2026/presentation/INV31-6.pdf)*<br>
   **Yoon Hyuck Cho**, Min Jun Kim, Min Jeon, and Youn Kyu Lee. JCCI 2026, pp. 447-448
 
 ## 🛠️ Technical Skills
